@@ -39,3 +39,9 @@ sysinfo.txt
 BehaviorBricks/
 .DS_Store
 Chapter02/.vsconfig
+
+# Unity 6 / IDE
+[Uu]ser[Ss]ettings/
+.vscode/
+*.slnx
+**/Assets/MobileDependencyResolver*
