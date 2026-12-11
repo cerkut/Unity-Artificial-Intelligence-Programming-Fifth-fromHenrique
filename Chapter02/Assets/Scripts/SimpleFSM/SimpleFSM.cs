@@ -28,7 +28,7 @@ public class SimpleFSM : FSM {
     private int health = 100;
 
     // We overwrite the deprecated built-in `rigidbody` variable.
-    new private Rigidbody rigidbody;
+    private Rigidbody rigidbody;
 
     //Player Transform
     private Transform playerTransform;

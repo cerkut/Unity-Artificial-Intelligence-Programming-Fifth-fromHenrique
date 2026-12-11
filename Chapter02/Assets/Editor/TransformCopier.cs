@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEditor;
 using System.Collections;
  
+[Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
 public class TransformCopier : ScriptableObject
 {
     private static Vector3 position;

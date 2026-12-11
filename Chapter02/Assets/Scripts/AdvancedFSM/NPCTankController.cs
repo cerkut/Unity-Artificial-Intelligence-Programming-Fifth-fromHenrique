@@ -7,7 +7,7 @@ public class NPCTankController : AdvancedFSM
     private int health;
 
     // We overwrite the deprecated built-in `rigidbody` variable.
-    new private Rigidbody rigidbody;
+    private Rigidbody rigidbody;
 
     //Player Transform
     protected Transform playerTransform;

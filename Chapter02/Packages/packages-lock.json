@@ -1,286 +1,372 @@
 {
   "dependencies": {
+    "com.unity.ext.nunit": {
+      "version": "2.1.1",
+      "depth": 2,
+      "source": "builtin",
+      "dependencies": {}
+    },
     "com.unity.ide.vscode": {
-      "dependencies": {},
+      "version": "1.2.5",
       "depth": 0,
       "source": "registry",
-      "url": "https://packages.unity.com",
-      "version": "1.2.5"
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.nuget.mono-cecil": {
+      "version": "1.11.6",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.nuget.newtonsoft-json": {
+      "version": "3.2.2",
+      "depth": 1,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.pipeline": {
+      "version": "1.1.0",
+      "depth": 0,
+      "source": "registry",
+      "dependencies": {
+        "com.unity.test-framework": "1.1.33",
+        "com.unity.nuget.mono-cecil": "1.11.6",
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.screencapture": "1.0.0",
+        "com.unity.nuget.newtonsoft-json": "3.0.2"
+      },
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.test-framework": {
+      "version": "1.9.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.ext.nunit": "2.1.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
     },
     "com.unity.modules.accessibility": {
-      "dependencies": {},
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
     },
     "com.unity.modules.adaptiveperformance": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
       "dependencies": {
         "com.unity.modules.subsystems": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
+      }
     },
     "com.unity.modules.ai": {
-      "dependencies": {},
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
     },
     "com.unity.modules.androidjni": {
-      "dependencies": {},
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.animation": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.assetbundle": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.audio": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.cloth": {
-      "dependencies": {
-        "com.unity.modules.physics": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.director": {
-      "dependencies": {
-        "com.unity.modules.animation": "1.0.0",
-        "com.unity.modules.audio": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.hierarchycore": {
-      "dependencies": {},
-      "depth": 1,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.imageconversion": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.imgui": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.jsonserialize": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.particlesystem": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.physics": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.physics2d": {
-      "dependencies": {},
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.screencapture": {
-      "dependencies": {
-        "com.unity.modules.imageconversion": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.subsystems": {
       "dependencies": {
         "com.unity.modules.jsonserialize": "1.0.0"
-      },
-      "depth": 1,
-      "source": "builtin",
-      "version": "1.0.0"
+      }
     },
-    "com.unity.modules.terrain": {
-      "dependencies": {},
+    "com.unity.modules.animation": {
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
+    },
+    "com.unity.modules.assetbundle": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.audio": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.cloth": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0"
+      }
+    },
+    "com.unity.modules.director": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.animation": "1.0.0"
+      }
+    },
+    "com.unity.modules.hierarchycore": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.imageconversion": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.imgui": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.jsonserialize": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.localizationruntime": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.smartstrings": "1.0.0",
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.audio": "1.0.0"
+      }
+    },
+    "com.unity.modules.particlesystem": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.physics": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.physics2d": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.physicscore2d": "1.0.0"
+      }
+    },
+    "com.unity.modules.physicscore2d": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.modules.screencapture": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
+    },
+    "com.unity.modules.smartstrings": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0"
+      }
+    },
+    "com.unity.modules.spritemask": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.tilemap": "1.0.0"
+      }
+    },
+    "com.unity.modules.subsystems": {
+      "version": "1.0.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
+    },
+    "com.unity.modules.terrain": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {}
     },
     "com.unity.modules.terrainphysics": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
       "dependencies": {
         "com.unity.modules.physics": "1.0.0",
         "com.unity.modules.terrain": "1.0.0"
-      },
+      }
+    },
+    "com.unity.modules.tetgen": {
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
     },
     "com.unity.modules.tilemap": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
       "dependencies": {
         "com.unity.modules.physics2d": "1.0.0"
-      },
+      }
+    },
+    "com.unity.modules.timelinefoundation": {
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
     },
     "com.unity.modules.ui": {
-      "dependencies": {},
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
     },
     "com.unity.modules.uielements": {
-      "dependencies": {
-        "com.unity.modules.hierarchycore": "1.0.0",
-        "com.unity.modules.imgui": "1.0.0",
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.modules.physics": "1.0.0",
-        "com.unity.modules.ui": "1.0.0"
-      },
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.ui": "1.0.0",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.hierarchycore": "1.0.0",
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.animation": "1.0.0",
+        "com.unity.modules.accessibility": "1.0.0"
+      }
     },
     "com.unity.modules.umbra": {
-      "dependencies": {},
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
     },
     "com.unity.modules.unityanalytics": {
-      "dependencies": {
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.modules.unitywebrequest": "1.0.0"
-      },
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0"
+      }
     },
     "com.unity.modules.unitywebrequest": {
-      "dependencies": {},
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
     },
     "com.unity.modules.unitywebrequestassetbundle": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
       "dependencies": {
         "com.unity.modules.assetbundle": "1.0.0",
         "com.unity.modules.unitywebrequest": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
+      }
     },
     "com.unity.modules.unitywebrequestaudio": {
-      "dependencies": {
-        "com.unity.modules.audio": "1.0.0",
-        "com.unity.modules.unitywebrequest": "1.0.0"
-      },
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.audio": "1.0.0"
+      }
     },
     "com.unity.modules.unitywebrequesttexture": {
-      "dependencies": {
-        "com.unity.modules.imageconversion": "1.0.0",
-        "com.unity.modules.unitywebrequest": "1.0.0"
-      },
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.unitywebrequest": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
     },
     "com.unity.modules.unitywebrequestwww": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
       "dependencies": {
-        "com.unity.modules.assetbundle": "1.0.0",
-        "com.unity.modules.audio": "1.0.0",
-        "com.unity.modules.imageconversion": "1.0.0",
         "com.unity.modules.unitywebrequest": "1.0.0",
         "com.unity.modules.unitywebrequestassetbundle": "1.0.0",
-        "com.unity.modules.unitywebrequestaudio": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
+        "com.unity.modules.unitywebrequestaudio": "1.0.0",
+        "com.unity.modules.audio": "1.0.0",
+        "com.unity.modules.assetbundle": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
     },
     "com.unity.modules.vectorgraphics": {
-      "dependencies": {
-        "com.unity.modules.imageconversion": "1.0.0",
-        "com.unity.modules.imgui": "1.0.0",
-        "com.unity.modules.uielements": "1.0.0"
-      },
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.uielements": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
+      }
     },
     "com.unity.modules.vehicles": {
-      "dependencies": {
-        "com.unity.modules.physics": "1.0.0"
-      },
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0"
+      }
     },
     "com.unity.modules.video": {
+      "version": "1.0.0",
+      "depth": 0,
+      "source": "builtin",
       "dependencies": {
         "com.unity.modules.audio": "1.0.0",
         "com.unity.modules.ui": "1.0.0",
         "com.unity.modules.unitywebrequest": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
-    },
-    "com.unity.modules.vr": {
-      "dependencies": {
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.modules.physics": "1.0.0",
-        "com.unity.modules.xr": "1.0.0"
-      },
-      "depth": 0,
-      "source": "builtin",
-      "version": "1.0.0"
+      }
     },
     "com.unity.modules.wind": {
-      "dependencies": {},
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {}
     },
     "com.unity.modules.xr": {
-      "dependencies": {
-        "com.unity.modules.jsonserialize": "1.0.0",
-        "com.unity.modules.physics": "1.0.0",
-        "com.unity.modules.subsystems": "1.0.0"
-      },
+      "version": "1.0.0",
       "depth": 0,
       "source": "builtin",
-      "version": "1.0.0"
+      "dependencies": {
+        "com.unity.modules.physics": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.modules.subsystems": "1.0.0"
+      }
     }
   }
 }
